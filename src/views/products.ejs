@@ -1,12 +1,12 @@
 <%- include('includes/header') %>
-<%- include('includes/solemate-theme') %>
+<%- include('includes/Soleva-theme') %>
 
 <body>
   <div class="sm-admin">
     <aside class="sm-sidebar">
       <a class="sm-brand" href="/admin">
         <span class="sm-brand-mark">SM</span>
-        <span class="sm-brand-name">SoleMate<small>Store admin</small></span>
+        <span class="sm-brand-name">Soleva<small>Store admin</small></span>
       </a>
       <span class="sm-nav-label">Workspace</span>
       <nav class="sm-nav" aria-label="Admin navigation">
@@ -30,7 +30,7 @@
         <div class="sm-breadcrumb">Workspace <span>/</span> <strong>Sneaker inventory</strong></div>
         <div class="sm-profile">
           <span class="sm-avatar"><%= typeof member !== "undefined" && member && member.memberNick ? member.memberNick.charAt(0).toUpperCase() : 'SM' %></span>
-          <span><%= typeof member !== "undefined" && member && member.memberNick ? member.memberNick : 'SoleMate Admin' %></span>
+          <span><%= typeof member !== "undefined" && member && member.memberNick ? member.memberNick : 'Soleva Admin' %></span>
         </div>
       </header>
 

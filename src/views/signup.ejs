@@ -1,12 +1,11 @@
-<%- include('includes/header') %>
-<%- include('includes/solemate-theme') %>
+<%- include('includes/header') %> <%- include('includes/Soleva-theme') %>
 
 <body>
   <main class="sm-auth">
     <aside class="sm-auth-panel">
       <a class="sm-brand" href="/admin">
         <span class="sm-brand-mark">SM</span>
-        <span class="sm-brand-name">SoleMate<small>Store admin</small></span>
+        <span class="sm-brand-name">Soleva<small>Store admin</small></span>
       </a>
       <div class="sm-auth-story">
         <span class="sm-eyebrow">Build your workspace</span>
@@ -15,7 +14,9 @@
           Create your store profile to start managing sneaker listings and
           customer accounts.
         </p>
-        <span class="sm-auth-stamp" aria-hidden="true">MADE FOR<br />STORE TEAMS</span>
+        <span class="sm-auth-stamp" aria-hidden="true"
+          >MADE FOR<br />STORE TEAMS</span
+        >
       </div>
     </aside>
 
@@ -29,7 +30,7 @@
       >
         <span class="sm-eyebrow">New store admin</span>
         <h2>Create your account.</h2>
-        <p class="sm-auth-intro">Set up your SoleMate store admin profile.</p>
+        <p class="sm-auth-intro">Set up your Soleva store admin profile.</p>
 
         <div class="sm-form-grid">
           <div class="sm-field">
@@ -83,7 +84,11 @@
         </div>
 
         <div class="sm-image-upload">
-          <img class="sm-image-preview upload-img-frame" src="/img/default.jpeg" alt="Store profile preview" />
+          <img
+            class="sm-image-preview upload-img-frame"
+            src="/img/default.jpeg"
+            alt="Store profile preview"
+          />
           <div class="sm-upload-control">
             <label for="input-file">Store profile image *</label>
             <input
@@ -99,10 +104,14 @@
         </div>
 
         <input name="memberType" value="SHOP" hidden />
-        <button class="sm-button sm-button--lime" name="signup" type="submit">CREATE STORE ACCOUNT</button>
+        <button class="sm-button sm-button--lime" name="signup" type="submit">
+          CREATE STORE ACCOUNT
+        </button>
         <p class="sm-auth-meta">
-          Already have an account? <a href="/admin/login">Sign in</a>
-          <br /><a href="/admin">Back to admin home</a>
+          Already have an account? <a href="/admin/login">Sign in</a> <br /><a
+            href="/admin"
+            >Back to admin home</a
+          >
         </p>
       </form>
     </section>

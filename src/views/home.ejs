@@ -1,12 +1,12 @@
 <%- include('includes/header') %>
-<%- include('includes/solemate-theme') %>
+<%- include('includes/Soleva-theme') %>
 
 <body>
   <div class="sm-admin">
     <aside class="sm-sidebar">
       <a class="sm-brand" href="/admin">
-        <span class="sm-brand-mark">SM</span>
-        <span class="sm-brand-name">SoleMate<small>Store admin</small></span>
+        <span class="sm-brand-mark">SL</span>
+        <span class="sm-brand-name">SOLEVA<small>Store admin</small></span>
       </a>
       <span class="sm-nav-label">Workspace</span>
       <nav class="sm-nav" aria-label="Admin navigation">
@@ -30,7 +30,7 @@
 
     <div class="sm-workspace">
       <header class="sm-topbar">
-        <div class="sm-breadcrumb">SoleMate <span>/</span> <strong>Overview</strong></div>
+        <div class="sm-breadcrumb">Soleva <span>/</span> <strong>Overview</strong></div>
         <% if (typeof member !== "undefined" && member) { %>
         <div class="sm-profile">
           <span class="sm-avatar"><%= member.memberNick.charAt(0).toUpperCase() %></span>
@@ -80,7 +80,7 @@
         <% } else { %>
         <section class="sm-welcome">
           <div class="sm-welcome-copy">
-            <span class="sm-eyebrow">SoleMate / Admin portal</span>
+            <span class="sm-eyebrow">Soleva / Admin portal</span>
             <h1>A better view<br />of your store.</h1>
             <p>
               Sign in to manage your sneaker inventory and customer accounts,
@@ -98,7 +98,7 @@
             <span class="sm-action-icon">↗</span>
             <span>
               <strong>Sign in to your store</strong>
-              <p>Pick up where you left off in your SoleMate workspace.</p>
+              <p>Pick up where you left off in your Soleva workspace.</p>
             </span>
             <span class="sm-action-arrow">↗</span>
           </a>
